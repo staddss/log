@@ -14,7 +14,7 @@ Chromebook の自動更新期限を過ぎた後も、セキュアモードは引
 自動更新を受信している ChromeOS デバイスは、ChromeOS Education Upgrade および ChromeOS Enterprise Upgrade と連携して動作します。最後の自動更新が行われた後は、既存および今後のポリシーが想定どおりに機能しなくなる可能性があるほか、テクニカル サポートの対象外となります。
 プラットフォームのリリース後、ご購入の際の参考になるよう自動更新期限がこのページに公開されます。ご購入にあたっては、自動更新期限をご確認ください。
 Google 認定 ChromeOS デバイス
-すべて開く  |  すべて閉じる
+すべて開く | すべて閉じる
 
 *These ChromeOS devices must opt in to receive extended updates. For details, see Extended updates support.
 
@@ -194,21 +194,33 @@ AOpen
 プロダクト	自動更新期限
 Chromebase Commercial	2021 年 9 月
 Chromebook Commercial Tab	2023 年 8 月
-Chromebox 4 	2032 年 6 月
+Chromebox 4	2032 年 6 月
 Chromebox Commercial	2021 年 9 月
 Chromebox Commercial 2	2028 年 6 月
 Chromebox Commercial 3	2032 年 6 月
+Chromebox Commercial 5	2034 年 6 月
 Chromebox Mini	2022 年 2 月
 Chromebox Mini 2	2031 年 6 月
+Chromebox Mini 3	2035 年 6 月
 Chromebox Education Mini 2	2031 年 6 月
 Chromebox Enterprise 4	2032 年 6 月
+Chromebox Enterprise Commercial 5	2034 年 6 月
 Chromebox Enterprise Mini 2	2031 年 6 月
+Chromebox Enterprise Mini 3	2035 年 6 月
 Chromebox Enterprise OPS	2034 年 6 月
 Chromebox OPS	2034 年 6 月
 Chromebox P1	2031 年 6 月
 Chromebox Enterprise P1	2031 年 6 月
 Chromebase Mini	2022 年 2 月
-アスコン
+Arai
+製品	自動更新期限
+Stratus ME1 Chromebook LTE	2035 年 6 月
+Stratus ME1 Chromebook Enterprise LTE	2035 年 6 月
+Stratus ME1 Chromebook Convertible	2035 年 6 月
+Stratus ME1 Chromebook Enterprise Convertible	2035 年 6 月
+ 
+
+Ascon
 プロダクト	自動更新期限
 Chromebook 11A	2029 年 6 月
 ASUS
@@ -831,6 +843,7 @@ OLPC
 XO Chromebook	2029 年 6 月
 Orbic
 プロダクト	自動更新期限
+5G Chromebook	2035 年 6 月
 Chromebook	2031 年 6 月
 Packard Bell
 プロダクト	自動更新期限

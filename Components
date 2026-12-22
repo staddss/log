@@ -15,10 +15,10 @@ Certificate Error Assistant - バージョン: 7
 Chrome App Deprecation Allowlist - バージョン: 2026.8.20.1
 ステータス - 最新
 アップデートを確認
-CRLSet - バージョン: 10894
-ステータス - 最新
+CRLSet - バージョン: 11006
+ステータス - 更新完了
 アップデートを確認
-Crowd Deny - バージョン: 2026.11.9.131
+Crowd Deny - バージョン: 2026.11.16.121
 ステータス - 最新
 アップデートを確認
 File Type Policies - バージョン: 159.0.8152.0
@@ -30,8 +30,8 @@ growth-campaigns - バージョン: 1.0.20260128.0
 Hyphenation - バージョン: 120.0.6050.0
 ステータス - 最新
 アップデートを確認
-Iwa Key Distribution - バージョン: 2026.11.9.1
-ステータス - 最新
+Iwa Key Distribution - バージョン: 2026.12.17.1
+ステータス - 更新完了
 アップデートを確認
 MEI Preload - バージョン: 1.1.0.3
 ステータス - 最新
@@ -39,22 +39,22 @@ MEI Preload - バージョン: 1.1.0.3
 OnDeviceHeadSuggest - バージョン: 20251015.822788937.14
 ステータス - 最新
 アップデートを確認
-Optimization Guide Geolocation Permission Predictions - バージョン: 2026.11.4.1604
+Optimization Guide Geolocation Permission Predictions - バージョン: 2026.12.16.1601
+ステータス - 更新完了
+アップデートを確認
+Optimization Guide Notification Permission Predictions - バージョン: 2026.12.16.1601
+ステータス - 更新完了
+アップデートを確認
+Optimization Guide On DeviceModels Manifest - バージョン: 1.20261214.2
 ステータス - 最新
 アップデートを確認
-Optimization Guide On DeviceModels Manifest - バージョン: 1.20261101.2
-ステータス - 最新
-アップデートを確認
-Optimization Hints - バージョン: 775
-ステータス - 最新
+Optimization Hints - バージョン: 798
+ステータス - 更新完了
 アップデートを確認
 Origin Trials - バージョン: 1.0.0.20
 ステータス - 最新
 アップデートを確認
-PKI Metadata - バージョン: 1834
-ステータス - 最新
-アップデートを確認
-Privacy Sandbox Attestations - バージョン: 2025.6.16.0
+PKI Metadata - バージョン: 1868
 ステータス - 最新
 アップデートを確認
 Safety Tips - バージョン: 3092
@@ -63,13 +63,13 @@ Safety Tips - バージョン: 3092
 Smart Dim - バージョン: 20210201.1
 ステータス - 最新
 アップデートを確認
-Subresource Filter Rules - バージョン: 9.73.1
+Subresource Filter Rules - バージョン: 9.74.0
 ステータス - 最新
 アップデートを確認
 Trust Token Key Commitments - バージョン: 2026.10.12.1
 ステータス - 最新
 アップデートを確認
-Widevine Content Decryption Module - バージョン: 4.10.2662.3
+Widevine Content Decryption Module - バージョン: 4.10.3112.0
 ステータス - 最新
 アップデートを確認
 Zxcvbn Data Dictionaries - バージョン: 3

@@ -498,49 +498,11 @@ wifi_power_save < status | enable | disable >
   Enable or disable WiFi power save mode.  This command is not persistent across
   system restarts.
 
-wireguard wireguard <cmd> [<args>]
-
-Available subcommands:
-
-list
-    Show all configured WireGuard services.
-show <name>
-    Show the WireGuard service with name <name>.
-new <name>
-    Create a new WireGuard service with name <name>.
-del <name>
-    Delete the configured WireGuard service with name <name>.
-set <name> [local-ip <ip1>[,<ip2>]] [private-key] [mtu <mtu>] [dns <ip1>[,<ip2>]...]
-           [peer <base64-public-key> [remove]
-                                     [endpoint <hostname>/<ip>:<port>]
-                                     [preshared-key]
-                                     [allowed-ips <ip1>/<cidr1>[,<ip2>/<cidr2>]...]
-                                     [persistent-keepalive <interval seconds>] ]...
-    Configure properties for the WireGuard service with name <name>. Most options should
-    have the same meaning and usage as in `wireguard-tools` (and `wg-quick`). Exceptions
-    are:
-    - At most one IPv4 address and one IPv6 address is supported for `local-ip`.
-    - If `dns` is not set, it will be defaulted to "8.8.8.8,8.8.4.4".
-    - If `mtu` is not set, it will be determined automatically. Set it to 0 to reset the
-      existing value.
-    - `endpoint` must be set before using `connect` command.
-    - `private-key` and `preshared-key` take no parameters. If they are used, this command
-      will prompt you to change the key (or remove the key) via stdin, to avoid leaving
-      them in the history of shell.
-    Note: If there is no IPv6 configuration (in ip, dns, or allowed-ips), IPv6 will be
-    blocked if the shortest prefix length in allowed-ips is less than 8.
-connect <name>
-    Connect to the configured WireGuard service with name <name>.
-disconnect <name>
-    Disconnect from the configured WireGuard service with name <name>.
-
-  Utility to configure and control a WireGuard VPN service
-
 crosh> 
-arc                     chaps_debug             dlc_list                force_activate_fips     insert_coin             p2p_update              route                   storage_test_1          time_info               upload_devcoredumps     wifi_power_save
-autest                  connectivity            dmesg                   free                    ipaddrs                 packet_capture          set_apn                 storage_test_2          top                     uptime                  wireguard
-battery_firmware        cras                    enroll_status           generate_firmware_dump  live_in_a_coal_mine     ping                    set_arpgw               swap                    tracepath               verify_ro
-battery_test            diag                    evtest                  gesture_prop            meminfo                 printscan_debug         set_time                sync                    u2f_flags               vmc
-bt_console              display_debug           exit                    help                    memory_test             rlz                     set_wake_on_lan         syslog                  uname                   vmstat
-ccd_pass                dlc_install             ff_debug                help_advanced           modem                   rollback                shell                   systrace                upload_crashes          vsh
+arc                     chaps_debug             dlc_list                force_activate_fips     ipaddrs                 packet_capture          set_apn                 storage_test_2          top                     uptime
+autest                  connectivity            dmesg                   free                    live_in_a_coal_mine     ping                    set_arpgw               swap                    tracepath               verify_ro
+battery_firmware        cras                    enroll_status           generate_firmware_dump  meminfo                 printscan_debug         set_time                sync                    u2f_flags               vmc
+battery_test            diag                    evtest                  gesture_prop            memory_test             rlz                     set_wake_on_lan         syslog                  uname                   vmstat
+bt_console              display_debug           exit                    help                    modem                   rollback                shell                   systrace                upload_crashes          vsh
+ccd_pass                dlc_install             ff_debug                help_advanced           p2p_update              route                   storage_test_1          time_info               upload_devcoredumps     wifi_power_save
 crosh> 

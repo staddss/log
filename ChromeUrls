@@ -35,6 +35,7 @@ chrome://connectivity-diagnostics
 chrome://connectors-internals
 chrome://constrained-test
 chrome://contextual-tasks
+chrome://craft
 chrome://crashes
 chrome://credits
 chrome://crostini-credits
@@ -155,7 +156,6 @@ chrome://smb-credentials-dialog
 chrome://smb-share-dialog
 chrome://suggest-internals
 chrome://support-tool
-chrome://sync-confirmation
 chrome://sync-internals
 chrome://sys-internals
 chrome://system
@@ -178,6 +178,7 @@ chrome://webrtc-internals
 chrome://webui-browser
 chrome://webui-toolbar.top-chrome
 chrome-untrusted://ai-overlay-dialog
+chrome-untrusted://bidi-mapper
 chrome-untrusted://boca-app
 chrome-untrusted://camera-app
 chrome-untrusted://class-tools-remote-display
